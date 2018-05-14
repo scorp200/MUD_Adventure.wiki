@@ -1,7 +1,7 @@
 ### open up the file
 `/mud_advanture/shared/items.js`
 
-### at the last item of items.mapping add `.` and use this format:
+### at the last item of items.mapping add `,` and use this format:
 `
 "name_of_item": {
 	id: 0,
